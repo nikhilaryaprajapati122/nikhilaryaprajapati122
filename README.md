@@ -48,7 +48,7 @@
   <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-00eaff?style=for-the-badge&logo=linkedin&logoColor=white">
 </a>
 
-<a href="https://nikhilaryaprajapati122.github.io/Portfoliyo/">
+<a href="https://portfolio-tech-nikhil.vercel.app/">
   <img src="https://img.shields.io/badge/PORTFOLIO-OPEN_SITE-00eaff?style=for-the-badge&logo=google-chrome&logoColor=white">
 </a>
 
